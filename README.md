@@ -101,4 +101,4 @@ The benchmark measures parsing and adjacency-list construction, not file-reading
 
 - Problem: Tree Diameter (1131)
 - Status: Accepted
-- Submission result: https://cses.fi/problemset/result/19547088/
+- Submission result: https://cses.fi/problemset/result/19584325/
