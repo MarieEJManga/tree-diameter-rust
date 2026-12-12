@@ -27,3 +27,7 @@ include = [".gitignore", ".env"]
 [[bench]]
 name = "tree_diameter"
 harness = false
+
+[[bench]]
+name = "input_parser"
+harness = false
